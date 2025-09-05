@@ -1,0 +1,92 @@
+
+  
+body{
+    text-align: center;
+    font-family: "Happy Monkey", system-ui;
+    color: #ffffff;
+    background: linear-gradient(#a2d2ff,pink);
+    text-shadow: 0  0  1px  black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}  
+#img{
+    border: 6px solid #EFB0C9;
+    width: 150px;
+    border-radius: 50%;
+}   
+.subject{
+    background-color: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.date{
+    background-color: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 8px;
+    margin-top: 0px;
+}
+.gift-card{
+    width: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("images2/giftwrap.jpg");
+    height: 400px;
+    background-size: cover;
+}
+
+.gift-card:hover{
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbm9zMjBkeDYyOGRmbnJ4dnoxenIyNXk2ZnE4Z2NwaHVienk4dWZ2cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/31lPv5L3aIvTi/giphy.gif");
+}
+.gift-hover{
+    margin-top: 0 ;
+}
+.gift-title{
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+.gift-card1{
+    width: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("images2/giftwrap.jpg");
+    height: 400px;
+    background-size: cover;
+    margin-left: 125px;
+}
+.gift-card1:hover{
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzVhejB2b3BueG0wbGl0c3ZjdWN2Njc0a2RzZGZpZmZnaDdleWIwcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/11sBLVxNs7v6WA/giphy.gif")
+}
+.gift-card2{
+    width: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("images2/giftwrap.jpg");
+    height: 400px;
+    background-size: cover;
+    /* margin-left: 125px; */
+}
+.gift-card2:hover{
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2VvMGx0a29lYmxuY2pkM2h4cWx0OGIxams0cHptZ2pkejY3cGdzOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/p0xvfeVhS7tlhGzIoh/giphy.gif")
+}
+.gift-card3{
+    width: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("images2/giftwrap.jpg");
+    height: 150px;
+    background-size: cover;
+    margin-left: 33px;
+    margin-bottom: 30px;
+}
+.gift-card3:hover{
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWgycGJya3Z2N3N6a210dGd6aHRvOW1hNXJpNjZnMnV1OGt2eDR0ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cF4DukHctq00r3aLSV/giphy.gif");
+}
+.ending0{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.ending{
+    margin-top: 0;
+}
